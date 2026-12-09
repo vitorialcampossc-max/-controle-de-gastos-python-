@@ -76,9 +76,3 @@ Sugestões para praticar depois:
 - Definir um orçamento mensal e mostrar quanto ainda pode ser gasto.
 - Exportar as despesas para CSV.
 
-## Publicar no GitHub
-
-Crie um repositório chamado `controle-de-gastos-python` e envie
-`controle_gastos.py`, `README.md` e `.gitignore`. Não envie seu arquivo de despesas.
-Antes de apresentar o projeto no portfólio, execute exemplos, personalize uma
-funcionalidade e pratique explicar o funcionamento das funções.
